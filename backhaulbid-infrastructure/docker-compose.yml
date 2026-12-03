@@ -164,6 +164,15 @@ services:
       INTERNAL_SERVICE_TOKEN: ${INTERNAL_SERVICE_TOKEN:-${INTERNAL_WALLET_TOKEN:?INTERNAL_WALLET_TOKEN is required}}
       DRIVER_REPLAY_KEY: ${DRIVER_REPLAY_KEY:-}
       GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      MANAGEMENT_HEALTH_MAIL_ENABLED: "false"
+      MAIL_HOST: ${MAIL_HOST:-}
+      MAIL_PORT: ${MAIL_PORT:-587}
+      MAIL_USERNAME: ${MAIL_USERNAME:-}
+      MAIL_PASSWORD: ${MAIL_PASSWORD:-}
+      MAIL_FROM: ${MAIL_FROM:-no-reply@backhaulbid.vn}
+      MAIL_FROM_NAME: ${MAIL_FROM_NAME:-BackhaulBid}
+      MAIL_SMTP_AUTH: ${MAIL_SMTP_AUTH:-true}
+      MAIL_SMTP_STARTTLS: ${MAIL_SMTP_STARTTLS:-true}
     volumes:
       - identity_documents:/data/business-verifications
     depends_on:
@@ -302,6 +311,7 @@ services:
       NOTIFICATION_SERVICE_URL: ${NOTIFICATION_SERVICE_URL:-http://notification-service:3002}
       SWAGGER_ENABLED: ${SWAGGER_ENABLED:-false}
       # Email OTP ký hợp đồng (Brevo SMTP hoặc Mailpit local)
+      MANAGEMENT_HEALTH_MAIL_ENABLED: "false"
       CONTRACT_OTP_MAIL_ENABLED: ${CONTRACT_OTP_MAIL_ENABLED:-true}
       MAIL_HOST: ${MAIL_HOST:-}
       MAIL_PORT: ${MAIL_PORT:-587}

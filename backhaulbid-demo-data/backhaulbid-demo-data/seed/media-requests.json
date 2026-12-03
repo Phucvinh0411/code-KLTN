@@ -1,0 +1,4193 @@
+[
+ {
+  "slot": "avatar_A1",
+  "folder": "avatars",
+  "ext": "png",
+  "spec": {
+   "type": "avatar",
+   "name": "Phạm Minh Quân",
+   "seed": "A1"
+  }
+ },
+ {
+  "slot": "avatar_A2",
+  "folder": "avatars",
+  "ext": "png",
+  "spec": {
+   "type": "avatar",
+   "name": "Lê Thị Ngọc Mai",
+   "seed": "A2"
+  }
+ },
+ {
+  "slot": "avatar_S1",
+  "folder": "avatars",
+  "ext": "png",
+  "spec": {
+   "type": "avatar",
+   "name": "Nguyễn Thị Thu Hà",
+   "seed": "S1"
+  }
+ },
+ {
+  "slot": "avatar_S2",
+  "folder": "avatars",
+  "ext": "png",
+  "spec": {
+   "type": "avatar",
+   "name": "Võ Thanh Tùng",
+   "seed": "S2"
+  }
+ },
+ {
+  "slot": "avatar_S3",
+  "folder": "avatars",
+  "ext": "png",
+  "spec": {
+   "type": "avatar",
+   "name": "Đặng Thu Trang",
+   "seed": "S3"
+  }
+ },
+ {
+  "slot": "avatar_C1",
+  "folder": "avatars",
+  "ext": "png",
+  "spec": {
+   "type": "avatar",
+   "name": "Trần Văn Phúc",
+   "seed": "C1"
+  }
+ },
+ {
+  "slot": "avatar_C2",
+  "folder": "avatars",
+  "ext": "png",
+  "spec": {
+   "type": "avatar",
+   "name": "Hoàng Đức Mạnh",
+   "seed": "C2"
+  }
+ },
+ {
+  "slot": "avatar_C3",
+  "folder": "avatars",
+  "ext": "png",
+  "spec": {
+   "type": "avatar",
+   "name": "Nguyễn Hữu Tài",
+   "seed": "C3"
+  }
+ },
+ {
+  "slot": "cccd_front_S6",
+  "local": true,
+  "ext": "jpg",
+  "spec": {
+   "type": "idcard_front",
+   "name": "Lý Minh Khoa",
+   "citizen": "083123477721",
+   "dob": "1973-03-10",
+   "sex": "M"
+  }
+ },
+ {
+  "slot": "cccd_back_S6",
+  "local": true,
+  "ext": "jpg",
+  "spec": {
+   "type": "idcard_back",
+   "citizen": "083123477721"
+  }
+ },
+ {
+  "slot": "selfie_S6",
+  "local": true,
+  "ext": "jpg",
+  "spec": {
+   "type": "selfie",
+   "name": "Lý Minh Khoa"
+  }
+ },
+ {
+  "slot": "license_S1",
+  "folder": "business-verifications/licenses",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP",
+   "subtitle": "Công ty cổ phần",
+   "fields": [
+    [
+     "Mã số doanh nghiệp",
+     "0315487296"
+    ],
+    [
+     "Tên doanh nghiệp",
+     "Công ty Cổ phần Thực phẩm Sài Gòn Xanh"
+    ],
+    [
+     "Địa chỉ trụ sở",
+     "Lô C5, Đường CN13, KCN Tân Bình, P. Tây Thạnh, Q. Tân Phú, TP. Hồ Chí Minh"
+    ],
+    [
+     "Người đại diện theo pháp luật",
+     "Nguyễn Thị Thu Hà"
+    ],
+    [
+     "Đăng ký lần đầu",
+     "2024-02-24"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "license_S2",
+  "folder": "business-verifications/licenses",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP",
+   "subtitle": "Công ty trách nhiệm hữu hạn",
+   "fields": [
+    [
+     "Mã số doanh nghiệp",
+     "3702581946"
+    ],
+    [
+     "Tên doanh nghiệp",
+     "Công ty TNHH Nội thất Gỗ Phương Nam"
+    ],
+    [
+     "Địa chỉ trụ sở",
+     "Số 8 Đại lộ Độc Lập, KCN VSIP I, TP. Thuận An, Bình Dương"
+    ],
+    [
+     "Người đại diện theo pháp luật",
+     "Võ Thanh Tùng"
+    ],
+    [
+     "Đăng ký lần đầu",
+     "2024-03-10"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "license_S3",
+  "folder": "business-verifications/licenses",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP",
+   "subtitle": "Công ty cổ phần",
+   "fields": [
+    [
+     "Mã số doanh nghiệp",
+     "0108934527"
+    ],
+    [
+     "Tên doanh nghiệp",
+     "Công ty Cổ phần Dược phẩm Minh Tâm"
+    ],
+    [
+     "Địa chỉ trụ sở",
+     "Lô 12, KCN Quang Minh, TT. Quang Minh, H. Mê Linh, Hà Nội"
+    ],
+    [
+     "Người đại diện theo pháp luật",
+     "Đặng Văn Minh"
+    ],
+    [
+     "Đăng ký lần đầu",
+     "2024-03-15"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "authorization_S3",
+  "folder": "business-verifications/authorization",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY ỦY QUYỀN",
+   "fields": [
+    [
+     "Bên ủy quyền",
+     "Đặng Văn Minh – Tổng Giám đốc"
+    ],
+    [
+     "Bên được ủy quyền",
+     "Đặng Thu Trang – Trưởng phòng Logistics"
+    ],
+    [
+     "Nội dung",
+     "Đại diện công ty đăng ký, giao dịch và ký hợp đồng vận chuyển trên nền tảng BackHaulBid"
+    ],
+    [
+     "Thời hạn",
+     "01/01/2026 – 31/12/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "license_S4",
+  "folder": "business-verifications/licenses",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP",
+   "subtitle": "Công ty trách nhiệm hữu hạn",
+   "fields": [
+    [
+     "Mã số doanh nghiệp",
+     "0402175839"
+    ],
+    [
+     "Tên doanh nghiệp",
+     "Công ty TNHH Điện máy Hoàng Long"
+    ],
+    [
+     "Địa chỉ trụ sở",
+     "Lô A7, KCN Hòa Khánh, Q. Liên Chiểu, Đà Nẵng"
+    ],
+    [
+     "Người đại diện theo pháp luật",
+     "Huỳnh Gia Bảo"
+    ],
+    [
+     "Đăng ký lần đầu",
+     "2024-06-07"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "license_S5",
+  "folder": "business-verifications/licenses",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP",
+   "subtitle": "Công ty hợp tác xã",
+   "fields": [
+    [
+     "Mã số doanh nghiệp",
+     "5801462379"
+    ],
+    [
+     "Tên doanh nghiệp",
+     "Hợp tác xã Nông sản Langbiang"
+    ],
+    [
+     "Địa chỉ trụ sở",
+     "Thôn Đa Thọ, X. Xuân Thọ, TP. Đà Lạt, Lâm Đồng"
+    ],
+    [
+     "Người đại diện theo pháp luật",
+     "Bùi Văn Lộc"
+    ],
+    [
+     "Đăng ký lần đầu",
+     "2024-05-23"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "license_C1",
+  "folder": "business-verifications/licenses",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP",
+   "subtitle": "Công ty trách nhiệm hữu hạn",
+   "fields": [
+    [
+     "Mã số doanh nghiệp",
+     "0314762851"
+    ],
+    [
+     "Tên doanh nghiệp",
+     "Công ty TNHH Vận tải Phúc An"
+    ],
+    [
+     "Địa chỉ trụ sở",
+     "128 Quốc lộ 1A, P. Bình Hưng Hòa B, Q. Bình Tân, TP. Hồ Chí Minh"
+    ],
+    [
+     "Người đại diện theo pháp luật",
+     "Trần Văn Phúc"
+    ],
+    [
+     "Đăng ký lần đầu",
+     "2024-02-19"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "transport_C1",
+  "folder": "business-verifications/licenses",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY PHÉP KINH DOANH VẬN TẢI BẰNG XE Ô TÔ",
+   "fields": [
+    [
+     "Đơn vị kinh doanh",
+     "Công ty TNHH Vận tải Phúc An"
+    ],
+    [
+     "Mã số thuế",
+     "0314762851"
+    ],
+    [
+     "Loại hình",
+     "Vận tải hàng hóa bằng xe ô tô"
+    ],
+    [
+     "Có giá trị đến",
+     "31/12/2030"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "license_C2",
+  "folder": "business-verifications/licenses",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP",
+   "subtitle": "Công ty trách nhiệm hữu hạn",
+   "fields": [
+    [
+     "Mã số doanh nghiệp",
+     "0106728419"
+    ],
+    [
+     "Tên doanh nghiệp",
+     "Công ty TNHH Vận tải Bắc Nam Express"
+    ],
+    [
+     "Địa chỉ trụ sở",
+     "Số 6 Ngô Gia Tự, P. Đức Giang, Q. Long Biên, Hà Nội"
+    ],
+    [
+     "Người đại diện theo pháp luật",
+     "Hoàng Đức Mạnh"
+    ],
+    [
+     "Đăng ký lần đầu",
+     "2024-03-05"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "transport_C2",
+  "folder": "business-verifications/licenses",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY PHÉP KINH DOANH VẬN TẢI BẰNG XE Ô TÔ",
+   "fields": [
+    [
+     "Đơn vị kinh doanh",
+     "Công ty TNHH Vận tải Bắc Nam Express"
+    ],
+    [
+     "Mã số thuế",
+     "0106728419"
+    ],
+    [
+     "Loại hình",
+     "Vận tải hàng hóa bằng xe ô tô"
+    ],
+    [
+     "Có giá trị đến",
+     "31/12/2030"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "license_C3",
+  "folder": "business-verifications/licenses",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP",
+   "subtitle": "Công ty cổ phần",
+   "fields": [
+    [
+     "Mã số doanh nghiệp",
+     "1801594263"
+    ],
+    [
+     "Tên doanh nghiệp",
+     "Công ty Cổ phần Logistics Mekong Trans"
+    ],
+    [
+     "Địa chỉ trụ sở",
+     "Lô 22A, KCN Trà Nóc 1, P. Trà Nóc, Q. Bình Thủy, Cần Thơ"
+    ],
+    [
+     "Người đại diện theo pháp luật",
+     "Nguyễn Hữu Tài"
+    ],
+    [
+     "Đăng ký lần đầu",
+     "2024-03-07"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "transport_C3",
+  "folder": "business-verifications/licenses",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY PHÉP KINH DOANH VẬN TẢI BẰNG XE Ô TÔ",
+   "fields": [
+    [
+     "Đơn vị kinh doanh",
+     "Công ty Cổ phần Logistics Mekong Trans"
+    ],
+    [
+     "Mã số thuế",
+     "1801594263"
+    ],
+    [
+     "Loại hình",
+     "Vận tải hàng hóa bằng xe ô tô"
+    ],
+    [
+     "Có giá trị đến",
+     "31/12/2030"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "license_C4",
+  "folder": "business-verifications/licenses",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP",
+   "subtitle": "Công ty trách nhiệm hữu hạn",
+   "fields": [
+    [
+     "Mã số doanh nghiệp",
+     "0201837465"
+    ],
+    [
+     "Tên doanh nghiệp",
+     "Công ty TNHH Container Hải Phòng Sea"
+    ],
+    [
+     "Địa chỉ trụ sở",
+     "Km 6 Đường Đình Vũ, P. Đông Hải 2, Q. Hải An, Hải Phòng"
+    ],
+    [
+     "Người đại diện theo pháp luật",
+     "Phan Quốc Việt"
+    ],
+    [
+     "Đăng ký lần đầu",
+     "2024-02-29"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "transport_C4",
+  "folder": "business-verifications/licenses",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY PHÉP KINH DOANH VẬN TẢI BẰNG XE Ô TÔ",
+   "fields": [
+    [
+     "Đơn vị kinh doanh",
+     "Công ty TNHH Container Hải Phòng Sea"
+    ],
+    [
+     "Mã số thuế",
+     "0201837465"
+    ],
+    [
+     "Loại hình",
+     "Vận tải hàng hóa bằng xe ô tô"
+    ],
+    [
+     "Có giá trị đến",
+     "31/12/2030"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "license_C5",
+  "folder": "business-verifications/licenses",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP",
+   "subtitle": "Công ty trách nhiệm hữu hạn",
+   "fields": [
+    [
+     "Mã số doanh nghiệp",
+     "5901738264"
+    ],
+    [
+     "Tên doanh nghiệp",
+     "Công ty TNHH Vận tải Tây Nguyên"
+    ],
+    [
+     "Địa chỉ trụ sở",
+     "286 Trường Chinh, P. Trà Bá, TP. Pleiku, Gia Lai"
+    ],
+    [
+     "Người đại diện theo pháp luật",
+     "Trịnh Văn Sơn"
+    ],
+    [
+     "Đăng ký lần đầu",
+     "2024-06-10"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "transport_C5",
+  "folder": "business-verifications/licenses",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY PHÉP KINH DOANH VẬN TẢI BẰNG XE Ô TÔ",
+   "fields": [
+    [
+     "Đơn vị kinh doanh",
+     "Công ty TNHH Vận tải Tây Nguyên"
+    ],
+    [
+     "Mã số thuế",
+     "5901738264"
+    ],
+    [
+     "Loại hình",
+     "Vận tải hàng hóa bằng xe ô tô"
+    ],
+    [
+     "Có giá trị đến",
+     "31/12/2030"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "license_C6",
+  "folder": "business-verifications/licenses",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP",
+   "subtitle": "Công ty trách nhiệm hữu hạn",
+   "fields": [
+    [
+     "Mã số doanh nghiệp",
+     "3603927518"
+    ],
+    [
+     "Tên doanh nghiệp",
+     "Công ty TNHH Vận tải Hùng Cường"
+    ],
+    [
+     "Địa chỉ trụ sở",
+     "91 Phạm Văn Thuận, P. Tân Mai, TP. Biên Hòa, Đồng Nai"
+    ],
+    [
+     "Người đại diện theo pháp luật",
+     "Đỗ Văn Hùng"
+    ],
+    [
+     "Đăng ký lần đầu",
+     "2024-02-22"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "transport_C6",
+  "folder": "business-verifications/licenses",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY PHÉP KINH DOANH VẬN TẢI BẰNG XE Ô TÔ",
+   "fields": [
+    [
+     "Đơn vị kinh doanh",
+     "Công ty TNHH Vận tải Hùng Cường"
+    ],
+    [
+     "Mã số thuế",
+     "3603927518"
+    ],
+    [
+     "Loại hình",
+     "Vận tải hàng hóa bằng xe ô tô"
+    ],
+    [
+     "Có giá trị đến",
+     "15/09/2026"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "insurance_C1_0",
+  "folder": "business-verifications/insurance",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN BẢO HIỂM TRÁCH NHIỆM DÂN SỰ CỦA NGƯỜI VẬN CHUYỂN HÀNG HÓA",
+   "fields": [
+    [
+     "Doanh nghiệp bảo hiểm",
+     "Tổng Công ty Bảo hiểm PVI"
+    ],
+    [
+     "Người được bảo hiểm",
+     "Công ty TNHH Vận tải Phúc An"
+    ],
+    [
+     "Số hợp đồng",
+     "HD-2026-3856B6"
+    ],
+    [
+     "Giới hạn trách nhiệm",
+     "5.000.000.000 đồng/vụ"
+    ],
+    [
+     "Hiệu lực đến",
+     "2027-09-26"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "insurance_C1_1",
+  "folder": "business-verifications/insurance",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN BẢO HIỂM TRÁCH NHIỆM DÂN SỰ CỦA NGƯỜI VẬN CHUYỂN HÀNG HÓA",
+   "fields": [
+    [
+     "Doanh nghiệp bảo hiểm",
+     "Tổng Công ty Bảo hiểm Bảo Việt"
+    ],
+    [
+     "Người được bảo hiểm",
+     "Công ty TNHH Vận tải Phúc An"
+    ],
+    [
+     "Số hợp đồng",
+     "HD-2025-A3C8F7"
+    ],
+    [
+     "Giới hạn trách nhiệm",
+     "3.000.000.000 đồng/vụ"
+    ],
+    [
+     "Hiệu lực đến",
+     "2026-08-12"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "insurance_C2_2",
+  "folder": "business-verifications/insurance",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN BẢO HIỂM TRÁCH NHIỆM DÂN SỰ CỦA NGƯỜI VẬN CHUYỂN HÀNG HÓA",
+   "fields": [
+    [
+     "Doanh nghiệp bảo hiểm",
+     "Tổng Công ty Cổ phần Bảo Minh"
+    ],
+    [
+     "Người được bảo hiểm",
+     "Công ty TNHH Vận tải Bắc Nam Express"
+    ],
+    [
+     "Số hợp đồng",
+     "HD-2026-586DA3"
+    ],
+    [
+     "Giới hạn trách nhiệm",
+     "3.000.000.000 đồng/vụ"
+    ],
+    [
+     "Hiệu lực đến",
+     "2027-06-18"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "insurance_C3_3",
+  "folder": "business-verifications/insurance",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN BẢO HIỂM TRÁCH NHIỆM DÂN SỰ CỦA NGƯỜI VẬN CHUYỂN HÀNG HÓA",
+   "fields": [
+    [
+     "Doanh nghiệp bảo hiểm",
+     "Tổng Công ty Cổ phần Bảo hiểm Petrolimex (PJICO)"
+    ],
+    [
+     "Người được bảo hiểm",
+     "Công ty Cổ phần Logistics Mekong Trans"
+    ],
+    [
+     "Số hợp đồng",
+     "HD-2026-3681E6"
+    ],
+    [
+     "Giới hạn trách nhiệm",
+     "5.000.000.000 đồng/vụ"
+    ],
+    [
+     "Hiệu lực đến",
+     "2027-08-17"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "insurance_C3_4",
+  "folder": "business-verifications/insurance",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN BẢO HIỂM TRÁCH NHIỆM DÂN SỰ CỦA NGƯỜI VẬN CHUYỂN HÀNG HÓA",
+   "fields": [
+    [
+     "Doanh nghiệp bảo hiểm",
+     "Tổng Công ty Bảo hiểm Quân đội (MIC)"
+    ],
+    [
+     "Người được bảo hiểm",
+     "Công ty Cổ phần Logistics Mekong Trans"
+    ],
+    [
+     "Số hợp đồng",
+     "HD-2026-43B730"
+    ],
+    [
+     "Giới hạn trách nhiệm",
+     "5.000.000.000 đồng/vụ"
+    ],
+    [
+     "Hiệu lực đến",
+     "2027-06-18"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "insurance_C4_5",
+  "folder": "business-verifications/insurance",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN BẢO HIỂM TRÁCH NHIỆM DÂN SỰ CỦA NGƯỜI VẬN CHUYỂN HÀNG HÓA",
+   "fields": [
+    [
+     "Doanh nghiệp bảo hiểm",
+     "Tổng Công ty Bảo hiểm PVI"
+    ],
+    [
+     "Người được bảo hiểm",
+     "Công ty TNHH Container Hải Phòng Sea"
+    ],
+    [
+     "Số hợp đồng",
+     "HD-2026-80348E"
+    ],
+    [
+     "Giới hạn trách nhiệm",
+     "2.000.000.000 đồng/vụ"
+    ],
+    [
+     "Hiệu lực đến",
+     "2027-03-30"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "insurance_C4_6",
+  "folder": "business-verifications/insurance",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN BẢO HIỂM TRÁCH NHIỆM DÂN SỰ CỦA NGƯỜI VẬN CHUYỂN HÀNG HÓA",
+   "fields": [
+    [
+     "Doanh nghiệp bảo hiểm",
+     "Tổng Công ty Bảo hiểm Bảo Việt"
+    ],
+    [
+     "Người được bảo hiểm",
+     "Công ty TNHH Container Hải Phòng Sea"
+    ],
+    [
+     "Số hợp đồng",
+     "HD-2026-F9C31C"
+    ],
+    [
+     "Giới hạn trách nhiệm",
+     "4.000.000.000 đồng/vụ"
+    ],
+    [
+     "Hiệu lực đến",
+     "2027-11-30"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "insurance_C5_7",
+  "folder": "business-verifications/insurance",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN BẢO HIỂM TRÁCH NHIỆM DÂN SỰ CỦA NGƯỜI VẬN CHUYỂN HÀNG HÓA",
+   "fields": [
+    [
+     "Doanh nghiệp bảo hiểm",
+     "Tổng Công ty Cổ phần Bảo Minh"
+    ],
+    [
+     "Người được bảo hiểm",
+     "Công ty TNHH Vận tải Tây Nguyên"
+    ],
+    [
+     "Số hợp đồng",
+     "HD-2026-6FB334"
+    ],
+    [
+     "Giới hạn trách nhiệm",
+     "1.000.000.000 đồng/vụ"
+    ],
+    [
+     "Hiệu lực đến",
+     "2027-11-05"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "insurance_C6_8",
+  "folder": "business-verifications/insurance",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN BẢO HIỂM TRÁCH NHIỆM DÂN SỰ CỦA NGƯỜI VẬN CHUYỂN HÀNG HÓA",
+   "fields": [
+    [
+     "Doanh nghiệp bảo hiểm",
+     "Tổng Công ty Cổ phần Bảo hiểm Petrolimex (PJICO)"
+    ],
+    [
+     "Người được bảo hiểm",
+     "Công ty TNHH Vận tải Hùng Cường"
+    ],
+    [
+     "Số hợp đồng",
+     "HD-2025-E514E5"
+    ],
+    [
+     "Giới hạn trách nhiệm",
+     "2.000.000.000 đồng/vụ"
+    ],
+    [
+     "Hiệu lực đến",
+     "2026-11-10"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "insurance_C2_9",
+  "folder": "business-verifications/insurance",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN BẢO HIỂM TRÁCH NHIỆM DÂN SỰ CỦA NGƯỜI VẬN CHUYỂN HÀNG HÓA",
+   "fields": [
+    [
+     "Doanh nghiệp bảo hiểm",
+     "Tổng Công ty Bảo hiểm Quân đội (MIC)"
+    ],
+    [
+     "Người được bảo hiểm",
+     "Công ty TNHH Vận tải Bắc Nam Express"
+    ],
+    [
+     "Số hợp đồng",
+     "HD-2026-8D0D08"
+    ],
+    [
+     "Giới hạn trách nhiệm",
+     "3.000.000.000 đồng/vụ"
+    ],
+    [
+     "Hiệu lực đến",
+     "2027-05-29"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C1V1_REGISTRATION",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ XE Ô TÔ",
+   "fields": [
+    [
+     "Biển số",
+     "51C-468.25"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Phúc An"
+    ],
+    [
+     "Loại xe",
+     "Thùng kín 8 tấn – Hino FG8J"
+    ],
+    [
+     "Tải trọng cho phép",
+     "8 tấn"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C1V1_INSPECTION_CERTIFICATE",
+  "folder": "vehicles/inspection",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN KIỂM ĐỊNH AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG",
+   "fields": [
+    [
+     "Biển số",
+     "51C-468.25"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Phúc An"
+    ],
+    [
+     "Loại xe",
+     "Thùng kín 8 tấn – Hino FG8J"
+    ],
+    [
+     "Tải trọng cho phép",
+     "8 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "28/06/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C1V1_LIABILITY_INSURANCE",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN BẢO HIỂM BẮT BUỘC TNDS CỦA CHỦ XE CƠ GIỚI",
+   "fields": [
+    [
+     "Biển số",
+     "51C-468.25"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Phúc An"
+    ],
+    [
+     "Loại xe",
+     "Thùng kín 8 tấn – Hino FG8J"
+    ],
+    [
+     "Tải trọng cho phép",
+     "8 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "27/08/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C1V2_REGISTRATION",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ XE Ô TÔ",
+   "fields": [
+    [
+     "Biển số",
+     "51D-152.67"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Phúc An"
+    ],
+    [
+     "Loại xe",
+     "Thùng mui bạt 15 tấn – Hyundai HD320"
+    ],
+    [
+     "Tải trọng cho phép",
+     "15 tấn"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C1V2_INSPECTION_CERTIFICATE",
+  "folder": "vehicles/inspection",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN KIỂM ĐỊNH AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG",
+   "fields": [
+    [
+     "Biển số",
+     "51D-152.67"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Phúc An"
+    ],
+    [
+     "Loại xe",
+     "Thùng mui bạt 15 tấn – Hyundai HD320"
+    ],
+    [
+     "Tải trọng cho phép",
+     "15 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "05/07/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C1V2_LIABILITY_INSURANCE",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN BẢO HIỂM BẮT BUỘC TNDS CỦA CHỦ XE CƠ GIỚI",
+   "fields": [
+    [
+     "Biển số",
+     "51D-152.67"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Phúc An"
+    ],
+    [
+     "Loại xe",
+     "Thùng mui bạt 15 tấn – Hyundai HD320"
+    ],
+    [
+     "Tải trọng cho phép",
+     "15 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "03/09/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C1V3_REGISTRATION",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ XE Ô TÔ",
+   "fields": [
+    [
+     "Biển số",
+     "51C-739.84"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Phúc An"
+    ],
+    [
+     "Loại xe",
+     "Thùng đông lạnh 5 tấn – Isuzu FRR (-18°C)"
+    ],
+    [
+     "Tải trọng cho phép",
+     "5 tấn"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C1V3_INSPECTION_CERTIFICATE",
+  "folder": "vehicles/inspection",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN KIỂM ĐỊNH AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG",
+   "fields": [
+    [
+     "Biển số",
+     "51C-739.84"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Phúc An"
+    ],
+    [
+     "Loại xe",
+     "Thùng đông lạnh 5 tấn – Isuzu FRR (-18°C)"
+    ],
+    [
+     "Tải trọng cho phép",
+     "5 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "12/07/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C1V3_LIABILITY_INSURANCE",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN BẢO HIỂM BẮT BUỘC TNDS CỦA CHỦ XE CƠ GIỚI",
+   "fields": [
+    [
+     "Biển số",
+     "51C-739.84"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Phúc An"
+    ],
+    [
+     "Loại xe",
+     "Thùng đông lạnh 5 tấn – Isuzu FRR (-18°C)"
+    ],
+    [
+     "Tải trọng cho phép",
+     "5 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "10/09/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C1V4_REGISTRATION",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ XE Ô TÔ",
+   "fields": [
+    [
+     "Biển số",
+     "51C-905.31"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Phúc An"
+    ],
+    [
+     "Loại xe",
+     "Thùng kín 2,5 tấn – Isuzu QKR"
+    ],
+    [
+     "Tải trọng cho phép",
+     "2,5 tấn"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C1V4_INSPECTION_CERTIFICATE",
+  "folder": "vehicles/inspection",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN KIỂM ĐỊNH AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG",
+   "fields": [
+    [
+     "Biển số",
+     "51C-905.31"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Phúc An"
+    ],
+    [
+     "Loại xe",
+     "Thùng kín 2,5 tấn – Isuzu QKR"
+    ],
+    [
+     "Tải trọng cho phép",
+     "2,5 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "19/07/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C1V5_REGISTRATION",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ XE Ô TÔ",
+   "fields": [
+    [
+     "Biển số",
+     "51E-226.09"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Phúc An"
+    ],
+    [
+     "Loại xe",
+     "Đầu kéo Hyundai Xcient + rơ moóc 40 feet"
+    ],
+    [
+     "Tải trọng cho phép",
+     "30 tấn"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C1V5_INSPECTION_CERTIFICATE",
+  "folder": "vehicles/inspection",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN KIỂM ĐỊNH AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG",
+   "fields": [
+    [
+     "Biển số",
+     "51E-226.09"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Phúc An"
+    ],
+    [
+     "Loại xe",
+     "Đầu kéo Hyundai Xcient + rơ moóc 40 feet"
+    ],
+    [
+     "Tải trọng cho phép",
+     "30 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "26/07/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C2V1_REGISTRATION",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ XE Ô TÔ",
+   "fields": [
+    [
+     "Biển số",
+     "29H-618.42"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Bắc Nam Express"
+    ],
+    [
+     "Loại xe",
+     "Thùng mui bạt 15 tấn – Hino FL8J"
+    ],
+    [
+     "Tải trọng cho phép",
+     "15 tấn"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C2V1_INSPECTION_CERTIFICATE",
+  "folder": "vehicles/inspection",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN KIỂM ĐỊNH AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG",
+   "fields": [
+    [
+     "Biển số",
+     "29H-618.42"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Bắc Nam Express"
+    ],
+    [
+     "Loại xe",
+     "Thùng mui bạt 15 tấn – Hino FL8J"
+    ],
+    [
+     "Tải trọng cho phép",
+     "15 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "02/08/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C2V1_LIABILITY_INSURANCE",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN BẢO HIỂM BẮT BUỘC TNDS CỦA CHỦ XE CƠ GIỚI",
+   "fields": [
+    [
+     "Biển số",
+     "29H-618.42"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Bắc Nam Express"
+    ],
+    [
+     "Loại xe",
+     "Thùng mui bạt 15 tấn – Hino FL8J"
+    ],
+    [
+     "Tải trọng cho phép",
+     "15 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "01/10/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C2V2_REGISTRATION",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ XE Ô TÔ",
+   "fields": [
+    [
+     "Biển số",
+     "29C-357.19"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Bắc Nam Express"
+    ],
+    [
+     "Loại xe",
+     "Thùng kín 9 tấn – Isuzu FVR"
+    ],
+    [
+     "Tải trọng cho phép",
+     "9 tấn"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C2V2_INSPECTION_CERTIFICATE",
+  "folder": "vehicles/inspection",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN KIỂM ĐỊNH AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG",
+   "fields": [
+    [
+     "Biển số",
+     "29C-357.19"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Bắc Nam Express"
+    ],
+    [
+     "Loại xe",
+     "Thùng kín 9 tấn – Isuzu FVR"
+    ],
+    [
+     "Tải trọng cho phép",
+     "9 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "09/08/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C2V4_REGISTRATION",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ XE Ô TÔ",
+   "fields": [
+    [
+     "Biển số",
+     "29C-842.36"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Bắc Nam Express"
+    ],
+    [
+     "Loại xe",
+     "Thùng lạnh 6 tấn – Hino FC (2–8°C)"
+    ],
+    [
+     "Tải trọng cho phép",
+     "6 tấn"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C2V4_INSPECTION_CERTIFICATE",
+  "folder": "vehicles/inspection",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN KIỂM ĐỊNH AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG",
+   "fields": [
+    [
+     "Biển số",
+     "29C-842.36"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Bắc Nam Express"
+    ],
+    [
+     "Loại xe",
+     "Thùng lạnh 6 tấn – Hino FC (2–8°C)"
+    ],
+    [
+     "Tải trọng cho phép",
+     "6 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "16/08/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C2V3_REGISTRATION",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ XE Ô TÔ",
+   "fields": [
+    [
+     "Biển số",
+     "29H-804.56"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Bắc Nam Express"
+    ],
+    [
+     "Loại xe",
+     "Xe sàn chở máy công trình 20 tấn"
+    ],
+    [
+     "Tải trọng cho phép",
+     "20 tấn"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C2V3_INSPECTION_CERTIFICATE",
+  "folder": "vehicles/inspection",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN KIỂM ĐỊNH AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG",
+   "fields": [
+    [
+     "Biển số",
+     "29H-804.56"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Bắc Nam Express"
+    ],
+    [
+     "Loại xe",
+     "Xe sàn chở máy công trình 20 tấn"
+    ],
+    [
+     "Tải trọng cho phép",
+     "20 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "23/08/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C3V1_REGISTRATION",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ XE Ô TÔ",
+   "fields": [
+    [
+     "Biển số",
+     "65C-128.77"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty Cổ phần Logistics Mekong Trans"
+    ],
+    [
+     "Loại xe",
+     "Thùng lạnh 8 tấn – Hino FG (2–8°C)"
+    ],
+    [
+     "Tải trọng cho phép",
+     "8 tấn"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C3V1_INSPECTION_CERTIFICATE",
+  "folder": "vehicles/inspection",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN KIỂM ĐỊNH AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG",
+   "fields": [
+    [
+     "Biển số",
+     "65C-128.77"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty Cổ phần Logistics Mekong Trans"
+    ],
+    [
+     "Loại xe",
+     "Thùng lạnh 8 tấn – Hino FG (2–8°C)"
+    ],
+    [
+     "Tải trọng cho phép",
+     "8 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "30/08/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C3V1_LIABILITY_INSURANCE",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN BẢO HIỂM BẮT BUỘC TNDS CỦA CHỦ XE CƠ GIỚI",
+   "fields": [
+    [
+     "Biển số",
+     "65C-128.77"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty Cổ phần Logistics Mekong Trans"
+    ],
+    [
+     "Loại xe",
+     "Thùng lạnh 8 tấn – Hino FG (2–8°C)"
+    ],
+    [
+     "Tải trọng cho phép",
+     "8 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "29/10/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C3V2_REGISTRATION",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ XE Ô TÔ",
+   "fields": [
+    [
+     "Biển số",
+     "65H-045.92"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty Cổ phần Logistics Mekong Trans"
+    ],
+    [
+     "Loại xe",
+     "Thùng mui bạt 18 tấn – Chenglong"
+    ],
+    [
+     "Tải trọng cho phép",
+     "18 tấn"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C3V2_INSPECTION_CERTIFICATE",
+  "folder": "vehicles/inspection",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN KIỂM ĐỊNH AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG",
+   "fields": [
+    [
+     "Biển số",
+     "65H-045.92"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty Cổ phần Logistics Mekong Trans"
+    ],
+    [
+     "Loại xe",
+     "Thùng mui bạt 18 tấn – Chenglong"
+    ],
+    [
+     "Tải trọng cho phép",
+     "18 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "06/09/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C3V3_REGISTRATION",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ XE Ô TÔ",
+   "fields": [
+    [
+     "Biển số",
+     "65C-311.08"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty Cổ phần Logistics Mekong Trans"
+    ],
+    [
+     "Loại xe",
+     "Thùng kín 6 tấn – Thaco Ollin"
+    ],
+    [
+     "Tải trọng cho phép",
+     "6 tấn"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C3V3_INSPECTION_CERTIFICATE",
+  "folder": "vehicles/inspection",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN KIỂM ĐỊNH AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG",
+   "fields": [
+    [
+     "Biển số",
+     "65C-311.08"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty Cổ phần Logistics Mekong Trans"
+    ],
+    [
+     "Loại xe",
+     "Thùng kín 6 tấn – Thaco Ollin"
+    ],
+    [
+     "Tải trọng cho phép",
+     "6 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "13/09/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C3V4_REGISTRATION",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ XE Ô TÔ",
+   "fields": [
+    [
+     "Biển số",
+     "65H-117.58"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty Cổ phần Logistics Mekong Trans"
+    ],
+    [
+     "Loại xe",
+     "Đầu kéo Hyundai Xcient + rơ moóc 40 feet"
+    ],
+    [
+     "Tải trọng cho phép",
+     "30 tấn"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C3V4_INSPECTION_CERTIFICATE",
+  "folder": "vehicles/inspection",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN KIỂM ĐỊNH AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG",
+   "fields": [
+    [
+     "Biển số",
+     "65H-117.58"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty Cổ phần Logistics Mekong Trans"
+    ],
+    [
+     "Loại xe",
+     "Đầu kéo Hyundai Xcient + rơ moóc 40 feet"
+    ],
+    [
+     "Tải trọng cho phép",
+     "30 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "20/09/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C4V1_REGISTRATION",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ XE Ô TÔ",
+   "fields": [
+    [
+     "Biển số",
+     "15C-772.13"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Container Hải Phòng Sea"
+    ],
+    [
+     "Loại xe",
+     "Đầu kéo Howo + rơ moóc 40 feet"
+    ],
+    [
+     "Tải trọng cho phép",
+     "32 tấn"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C4V1_INSPECTION_CERTIFICATE",
+  "folder": "vehicles/inspection",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN KIỂM ĐỊNH AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG",
+   "fields": [
+    [
+     "Biển số",
+     "15C-772.13"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Container Hải Phòng Sea"
+    ],
+    [
+     "Loại xe",
+     "Đầu kéo Howo + rơ moóc 40 feet"
+    ],
+    [
+     "Tải trọng cho phép",
+     "32 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "27/09/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C4V1_LIABILITY_INSURANCE",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN BẢO HIỂM BẮT BUỘC TNDS CỦA CHỦ XE CƠ GIỚI",
+   "fields": [
+    [
+     "Biển số",
+     "15C-772.13"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Container Hải Phòng Sea"
+    ],
+    [
+     "Loại xe",
+     "Đầu kéo Howo + rơ moóc 40 feet"
+    ],
+    [
+     "Tải trọng cho phép",
+     "32 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "26/11/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C4V2_REGISTRATION",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ XE Ô TÔ",
+   "fields": [
+    [
+     "Biển số",
+     "15H-219.60"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Container Hải Phòng Sea"
+    ],
+    [
+     "Loại xe",
+     "Đầu kéo Freightliner + rơ moóc 20 feet"
+    ],
+    [
+     "Tải trọng cho phép",
+     "28 tấn"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C4V2_INSPECTION_CERTIFICATE",
+  "folder": "vehicles/inspection",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN KIỂM ĐỊNH AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG",
+   "fields": [
+    [
+     "Biển số",
+     "15H-219.60"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Container Hải Phòng Sea"
+    ],
+    [
+     "Loại xe",
+     "Đầu kéo Freightliner + rơ moóc 20 feet"
+    ],
+    [
+     "Tải trọng cho phép",
+     "28 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "04/10/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C5V1_REGISTRATION",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ XE Ô TÔ",
+   "fields": [
+    [
+     "Biển số",
+     "81C-095.44"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Tây Nguyên"
+    ],
+    [
+     "Loại xe",
+     "Thùng mui bạt 7 tấn – Thaco Auman"
+    ],
+    [
+     "Tải trọng cho phép",
+     "7 tấn"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C5V1_INSPECTION_CERTIFICATE",
+  "folder": "vehicles/inspection",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN KIỂM ĐỊNH AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG",
+   "fields": [
+    [
+     "Biển số",
+     "81C-095.44"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Tây Nguyên"
+    ],
+    [
+     "Loại xe",
+     "Thùng mui bạt 7 tấn – Thaco Auman"
+    ],
+    [
+     "Tải trọng cho phép",
+     "7 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "11/10/2027"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C6V1_REGISTRATION",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ XE Ô TÔ",
+   "fields": [
+    [
+     "Biển số",
+     "60C-487.21"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Hùng Cường"
+    ],
+    [
+     "Loại xe",
+     "Đầu kéo Hyundai + rơ moóc 40 feet"
+    ],
+    [
+     "Tải trọng cho phép",
+     "30 tấn"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C6V1_INSPECTION_CERTIFICATE",
+  "folder": "vehicles/inspection",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN KIỂM ĐỊNH AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG",
+   "fields": [
+    [
+     "Biển số",
+     "60C-487.21"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Hùng Cường"
+    ],
+    [
+     "Loại xe",
+     "Đầu kéo Hyundai + rơ moóc 40 feet"
+    ],
+    [
+     "Tải trọng cho phép",
+     "30 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "18/11/2026"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C6V2_REGISTRATION",
+  "folder": "vehicles/registration",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN ĐĂNG KÝ XE Ô TÔ",
+   "fields": [
+    [
+     "Biển số",
+     "60C-552.73"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Hùng Cường"
+    ],
+    [
+     "Loại xe",
+     "Thùng mui bạt 14 tấn – Dongfeng"
+    ],
+    [
+     "Tải trọng cho phép",
+     "14 tấn"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "vdoc_C6V2_INSPECTION_CERTIFICATE",
+  "folder": "vehicles/inspection",
+  "ext": "png",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY CHỨNG NHẬN KIỂM ĐỊNH AN TOÀN KỸ THUẬT VÀ BẢO VỆ MÔI TRƯỜNG",
+   "fields": [
+    [
+     "Biển số",
+     "60C-552.73"
+    ],
+    [
+     "Chủ phương tiện",
+     "Công ty TNHH Vận tải Hùng Cường"
+    ],
+    [
+     "Loại xe",
+     "Thùng mui bạt 14 tấn – Dongfeng"
+    ],
+    [
+     "Tải trọng cho phép",
+     "14 tấn"
+    ],
+    [
+     "Có hiệu lực đến",
+     "18/11/2026"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "license_C1D1",
+  "folder": "drivers/license",
+  "ext": "png",
+  "spec": {
+   "type": "license",
+   "name": "Nguyễn Văn Hậu",
+   "number": "790185003421",
+   "cls": "FC",
+   "expired": false
+  }
+ },
+ {
+  "slot": "license_C1D2",
+  "folder": "drivers/license",
+  "ext": "png",
+  "spec": {
+   "type": "license",
+   "name": "Lê Minh Tuấn",
+   "number": "790192007635",
+   "cls": "C",
+   "expired": false
+  }
+ },
+ {
+  "slot": "license_C1D3",
+  "folder": "drivers/license",
+  "ext": "png",
+  "spec": {
+   "type": "license",
+   "name": "Phạm Quốc Bình",
+   "number": "790188012947",
+   "cls": "C",
+   "expired": false
+  }
+ },
+ {
+  "slot": "license_C1D4",
+  "folder": "drivers/license",
+  "ext": "png",
+  "spec": {
+   "type": "license",
+   "name": "Trương Văn Lực",
+   "number": "790195004816",
+   "cls": "B2",
+   "expired": false
+  }
+ },
+ {
+  "slot": "license_C1D5",
+  "folder": "drivers/license",
+  "ext": "png",
+  "spec": {
+   "type": "license",
+   "name": "Võ Hoàng Nam",
+   "number": "790199016253",
+   "cls": "FC",
+   "expired": false
+  }
+ },
+ {
+  "slot": "license_C2D1",
+  "folder": "drivers/license",
+  "ext": "png",
+  "spec": {
+   "type": "license",
+   "name": "Đỗ Văn Khánh",
+   "number": "010184009372",
+   "cls": "FC",
+   "expired": false
+  }
+ },
+ {
+  "slot": "license_C2D2",
+  "folder": "drivers/license",
+  "ext": "png",
+  "spec": {
+   "type": "license",
+   "name": "Nguyễn Đức Thắng",
+   "number": "010190015284",
+   "cls": "C",
+   "expired": false
+  }
+ },
+ {
+  "slot": "license_C2D3",
+  "folder": "drivers/license",
+  "ext": "png",
+  "spec": {
+   "type": "license",
+   "name": "Hà Văn Long",
+   "number": "010196023617",
+   "cls": "C",
+   "expired": false
+  }
+ },
+ {
+  "slot": "license_C3D1",
+  "folder": "drivers/license",
+  "ext": "png",
+  "spec": {
+   "type": "license",
+   "name": "Lâm Văn Phát",
+   "number": "920187004528",
+   "cls": "C",
+   "expired": false
+  }
+ },
+ {
+  "slot": "license_C3D2",
+  "folder": "drivers/license",
+  "ext": "png",
+  "spec": {
+   "type": "license",
+   "name": "Trần Thanh Sang",
+   "number": "920191011736",
+   "cls": "FC",
+   "expired": false
+  }
+ },
+ {
+  "slot": "license_C4D1",
+  "folder": "drivers/license",
+  "ext": "png",
+  "spec": {
+   "type": "license",
+   "name": "Vũ Văn Hải",
+   "number": "310183006129",
+   "cls": "FC",
+   "expired": false
+  }
+ },
+ {
+  "slot": "license_C4D2",
+  "folder": "drivers/license",
+  "ext": "png",
+  "spec": {
+   "type": "license",
+   "name": "Ngô Quang Huy",
+   "number": "310186014382",
+   "cls": "FC",
+   "expired": true
+  }
+ },
+ {
+  "slot": "license_C5D1",
+  "folder": "drivers/license",
+  "ext": "png",
+  "spec": {
+   "type": "license",
+   "name": "Nguyễn Văn Đạt",
+   "number": "640193008254",
+   "cls": "C",
+   "expired": false
+  }
+ },
+ {
+  "slot": "license_C6D1",
+  "folder": "drivers/license",
+  "ext": "png",
+  "spec": {
+   "type": "license",
+   "name": "Đinh Công Tráng",
+   "number": "750185019473",
+   "cls": "FC",
+   "expired": false
+  }
+ },
+ {
+  "slot": "gvd_O3_0",
+  "folder": "goods-value-docs",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "HÓA ĐƠN GIÁ TRỊ GIA TĂNG",
+   "fields": [
+    [
+     "Bên bán",
+     "Công ty Cổ phần Dược phẩm Minh Tâm"
+    ],
+    [
+     "Hàng hóa",
+     "Dược phẩm kê đơn, vaccine, vật tư tiêu hao"
+    ],
+    [
+     "Khối lượng",
+     "3.2 tấn"
+    ],
+    [
+     "Tổng giá trị",
+     "1.850.000.000 đồng"
+    ],
+    [
+     "Ngày lập",
+     "2026-11-26"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "gvd_O3_1",
+  "folder": "goods-value-docs",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "ỦY NHIỆM CHI",
+   "fields": [
+    [
+     "Bên bán",
+     "Công ty Cổ phần Dược phẩm Minh Tâm"
+    ],
+    [
+     "Hàng hóa",
+     "Dược phẩm kê đơn, vaccine, vật tư tiêu hao"
+    ],
+    [
+     "Khối lượng",
+     "3.2 tấn"
+    ],
+    [
+     "Tổng giá trị",
+     "1.850.000.000 đồng"
+    ],
+    [
+     "Ngày lập",
+     "2026-11-26"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "gvd_P2_0",
+  "folder": "goods-value-docs",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "HÓA ĐƠN GIÁ TRỊ GIA TĂNG",
+   "fields": [
+    [
+     "Bên bán",
+     "Công ty Cổ phần Dược phẩm Minh Tâm"
+    ],
+    [
+     "Hàng hóa",
+     "Thiết bị y tế đóng thùng gỗ, có chống sốc"
+    ],
+    [
+     "Khối lượng",
+     "2.8 tấn"
+    ],
+    [
+     "Tổng giá trị",
+     "3.200.000.000 đồng"
+    ],
+    [
+     "Ngày lập",
+     "2026-11-29"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "gvd_P2_1",
+  "folder": "goods-value-docs",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "HỢP ĐỒNG MUA BÁN HÀNG HÓA",
+   "fields": [
+    [
+     "Bên bán",
+     "Công ty Cổ phần Dược phẩm Minh Tâm"
+    ],
+    [
+     "Hàng hóa",
+     "Thiết bị y tế đóng thùng gỗ, có chống sốc"
+    ],
+    [
+     "Khối lượng",
+     "2.8 tấn"
+    ],
+    [
+     "Tổng giá trị",
+     "3.200.000.000 đồng"
+    ],
+    [
+     "Ngày lập",
+     "2026-11-29"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "gvd_K02_0",
+  "folder": "goods-value-docs",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "HÓA ĐƠN GIÁ TRỊ GIA TĂNG",
+   "fields": [
+    [
+     "Bên bán",
+     "Công ty Cổ phần Dược phẩm Minh Tâm"
+    ],
+    [
+     "Hàng hóa",
+     "Dược phẩm đóng thùng"
+    ],
+    [
+     "Khối lượng",
+     "4 tấn"
+    ],
+    [
+     "Tổng giá trị",
+     "520.000.000 đồng"
+    ],
+    [
+     "Ngày lập",
+     "2026-10-16"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "gvd_K06_0",
+  "folder": "goods-value-docs",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "HÓA ĐƠN GIÁ TRỊ GIA TĂNG",
+   "fields": [
+    [
+     "Bên bán",
+     "Công ty Cổ phần Thực phẩm Sài Gòn Xanh"
+    ],
+    [
+     "Hàng hóa",
+     "Nước giải khát đóng lon, thùng 24"
+    ],
+    [
+     "Khối lượng",
+     "9 tấn"
+    ],
+    [
+     "Tổng giá trị",
+     "310.000.000 đồng"
+    ],
+    [
+     "Ngày lập",
+     "2026-10-31"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "gvd_K06_1",
+  "folder": "goods-value-docs",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "PHIẾU THU",
+   "fields": [
+    [
+     "Bên bán",
+     "Công ty Cổ phần Thực phẩm Sài Gòn Xanh"
+    ],
+    [
+     "Hàng hóa",
+     "Nước giải khát đóng lon, thùng 24"
+    ],
+    [
+     "Khối lượng",
+     "9 tấn"
+    ],
+    [
+     "Tổng giá trị",
+     "310.000.000 đồng"
+    ],
+    [
+     "Ngày lập",
+     "2026-10-31"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "gvd_K11_0",
+  "folder": "goods-value-docs",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "HÓA ĐƠN GIÁ TRỊ GIA TĂNG",
+   "fields": [
+    [
+     "Bên bán",
+     "Công ty Cổ phần Dược phẩm Minh Tâm"
+    ],
+    [
+     "Hàng hóa",
+     "Máy xét nghiệm và phụ kiện đóng thùng gỗ"
+    ],
+    [
+     "Khối lượng",
+     "6 tấn"
+    ],
+    [
+     "Tổng giá trị",
+     "2.400.000.000 đồng"
+    ],
+    [
+     "Ngày lập",
+     "2026-11-08"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "gvd_K11_1",
+  "folder": "goods-value-docs",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "HỢP ĐỒNG MUA BÁN HÀNG HÓA",
+   "fields": [
+    [
+     "Bên bán",
+     "Công ty Cổ phần Dược phẩm Minh Tâm"
+    ],
+    [
+     "Hàng hóa",
+     "Máy xét nghiệm và phụ kiện đóng thùng gỗ"
+    ],
+    [
+     "Khối lượng",
+     "6 tấn"
+    ],
+    [
+     "Tổng giá trị",
+     "2.400.000.000 đồng"
+    ],
+    [
+     "Ngày lập",
+     "2026-11-08"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "gvd_K13_0",
+  "folder": "goods-value-docs",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "HÓA ĐƠN GIÁ TRỊ GIA TĂNG",
+   "fields": [
+    [
+     "Bên bán",
+     "Công ty Cổ phần Thực phẩm Sài Gòn Xanh"
+    ],
+    [
+     "Hàng hóa",
+     "Thực phẩm khô đóng thùng"
+    ],
+    [
+     "Khối lượng",
+     "12 tấn"
+    ],
+    [
+     "Tổng giá trị",
+     "720.000.000 đồng"
+    ],
+    [
+     "Ngày lập",
+     "2026-11-22"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "gvd_K26_0",
+  "folder": "goods-value-docs",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "HÓA ĐƠN GIÁ TRỊ GIA TĂNG",
+   "fields": [
+    [
+     "Bên bán",
+     "Công ty Cổ phần Dược phẩm Minh Tâm"
+    ],
+    [
+     "Hàng hóa",
+     "Vaccine, sinh phẩm (2–8°C)"
+    ],
+    [
+     "Khối lượng",
+     "2 tấn"
+    ],
+    [
+     "Tổng giá trị",
+     "2.100.000.000 đồng"
+    ],
+    [
+     "Ngày lập",
+     "2026-10-30"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "gvd_K26_1",
+  "folder": "goods-value-docs",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "ỦY NHIỆM CHI",
+   "fields": [
+    [
+     "Bên bán",
+     "Công ty Cổ phần Dược phẩm Minh Tâm"
+    ],
+    [
+     "Hàng hóa",
+     "Vaccine, sinh phẩm (2–8°C)"
+    ],
+    [
+     "Khối lượng",
+     "2 tấn"
+    ],
+    [
+     "Tổng giá trị",
+     "2.100.000.000 đồng"
+    ],
+    [
+     "Ngày lập",
+     "2026-10-30"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "handover_T01_0",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – HTX Nông sản Langbiang – Xuân Thọ",
+   "plate": "51C-739.84",
+   "at": "2026-10-16 00:45",
+   "gps": "11.96000, 108.51000",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T01_1",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – HTX Nông sản Langbiang – Xuân Thọ",
+   "plate": "51C-739.84",
+   "at": "2026-10-16 00:46",
+   "gps": "11.96000, 108.51000",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T01_0",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Kho lạnh Sài Gòn Xanh – Lê Minh Xuân",
+   "plate": "51C-739.84",
+   "at": "2026-10-16 14:54",
+   "gps": "10.74420, 106.54760",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T01_1",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Kho lạnh Sài Gòn Xanh – Lê Minh Xuân",
+   "plate": "51C-739.84",
+   "at": "2026-10-16 14:57",
+   "gps": "10.74420, 106.54760",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T02_0",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Kho tổng Dược Minh Tâm – KCN Quang Minh",
+   "plate": "29C-357.19",
+   "at": "2026-10-21 00:45",
+   "gps": "21.18800, 105.76400",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T02_0",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Kho phân phối dược Minh Tâm – Lê Chân",
+   "plate": "29C-357.19",
+   "at": "2026-10-21 11:59",
+   "gps": "20.85620, 106.68300",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T03_0",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Kho Sài Gòn Xanh – KCN Tân Bình",
+   "plate": "65C-311.08",
+   "at": "2026-10-25 00:45",
+   "gps": "10.81060, 106.61850",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T03_1",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Kho Sài Gòn Xanh – KCN Tân Bình",
+   "plate": "65C-311.08",
+   "at": "2026-10-25 00:46",
+   "gps": "10.81060, 106.61850",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T03_0",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Siêu thị Sài Gòn Xanh Ninh Kiều",
+   "plate": "65C-311.08",
+   "at": "2026-10-25 10:54",
+   "gps": "10.03410, 105.78520",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T03_1",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Siêu thị Sài Gòn Xanh Ninh Kiều",
+   "plate": "65C-311.08",
+   "at": "2026-10-25 10:57",
+   "gps": "10.03410, 105.78520",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T04_0",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Xưởng Gỗ Phương Nam – VSIP I",
+   "plate": "15C-772.13",
+   "at": "2026-10-28 00:45",
+   "gps": "10.92850, 106.71180",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T04_0",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Cảng Đình Vũ",
+   "plate": "15C-772.13",
+   "at": "2026-10-29 19:24",
+   "gps": "20.83890, 106.76500",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T05_0",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Kho Sài Gòn Xanh – KCN Tân Bình",
+   "plate": "51D-152.67",
+   "at": "2026-11-01 00:45",
+   "gps": "10.81060, 106.61850",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T05_1",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Kho Sài Gòn Xanh – KCN Tân Bình",
+   "plate": "51D-152.67",
+   "at": "2026-11-01 00:46",
+   "gps": "10.81060, 106.61850",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T05_0",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Trung tâm phân phối Sài Gòn Xanh – Long Biên",
+   "plate": "51D-152.67",
+   "at": "2026-11-02 19:04",
+   "gps": "21.04200, 105.88900",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T05_1",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Trung tâm phân phối Sài Gòn Xanh – Long Biên",
+   "plate": "51D-152.67",
+   "at": "2026-11-02 19:07",
+   "gps": "21.04200, 105.88900",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T06_0",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Kho Sài Gòn Xanh – KCN Tân Bình",
+   "plate": "29H-618.42",
+   "at": "2026-11-05 00:45",
+   "gps": "10.81060, 106.61850",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T06_0",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Trung tâm phân phối Nha Trang – KCN Suối Dầu",
+   "plate": "29H-618.42",
+   "at": "2026-11-05 16:24",
+   "gps": "12.10500, 109.07300",
+   "damaged": true
+  }
+ },
+ {
+  "slot": "handover_T07_0",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Xưởng Gỗ Phương Nam – VSIP I",
+   "plate": "60C-487.21",
+   "at": "2026-10-04 00:45",
+   "gps": "10.92850, 106.71180",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T07_1",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Xưởng Gỗ Phương Nam – VSIP I",
+   "plate": "60C-487.21",
+   "at": "2026-10-04 00:46",
+   "gps": "10.92850, 106.71180",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T07_0",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Cảng Cát Lái",
+   "plate": "60C-487.21",
+   "at": "2026-10-04 13:24",
+   "gps": "10.75780, 106.78890",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T07_1",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Cảng Cát Lái",
+   "plate": "60C-487.21",
+   "at": "2026-10-04 13:27",
+   "gps": "10.75780, 106.78890",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T08_0",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Nhà máy gạo – KCN Đức Hòa 1",
+   "plate": "60C-552.73",
+   "at": "2026-10-07 00:45",
+   "gps": "10.88200, 106.42100",
+   "damaged": true
+  }
+ },
+ {
+  "slot": "proof_T08_0",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Trung tâm phân phối Sài Gòn Xanh – Long Biên",
+   "plate": "60C-552.73",
+   "at": "2026-10-08 22:04",
+   "gps": "21.04200, 105.88900",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T09_0",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Kho tổng Dược Minh Tâm – KCN Quang Minh",
+   "plate": "60C-552.73",
+   "at": "2026-10-10 00:45",
+   "gps": "21.18800, 105.76400",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T09_1",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Kho tổng Dược Minh Tâm – KCN Quang Minh",
+   "plate": "60C-552.73",
+   "at": "2026-10-10 00:46",
+   "gps": "21.18800, 105.76400",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T10_0",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Kho lạnh Sài Gòn Xanh – Lê Minh Xuân",
+   "plate": "15H-219.60",
+   "at": "2026-11-09 00:45",
+   "gps": "10.74420, 106.54760",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T10_0",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Trung tâm phân phối Sài Gòn Xanh – Long Biên",
+   "plate": "15H-219.60",
+   "at": "2026-11-10 18:54",
+   "gps": "21.04200, 105.88900",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T11_0",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Nhà máy thiết bị y tế – VSIP Bắc Ninh",
+   "plate": "15C-772.13",
+   "at": "2026-11-13 00:45",
+   "gps": "21.11800, 105.98000",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T11_1",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Nhà máy thiết bị y tế – VSIP Bắc Ninh",
+   "plate": "15C-772.13",
+   "at": "2026-11-13 00:46",
+   "gps": "21.11800, 105.98000",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T11_0",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Trung tâm phân phối Thủ Đức",
+   "plate": "15C-772.13",
+   "at": "2026-11-15 00:44",
+   "gps": "10.84940, 106.77160",
+   "damaged": true
+  }
+ },
+ {
+  "slot": "proof_T11_1",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Trung tâm phân phối Thủ Đức",
+   "plate": "15C-772.13",
+   "at": "2026-11-15 00:47",
+   "gps": "10.84940, 106.77160",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T13_0",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Kho Sài Gòn Xanh – KCN Tân Bình",
+   "plate": "51D-152.67",
+   "at": "2026-11-27 00:45",
+   "gps": "10.81060, 106.61850",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T13_1",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Kho Sài Gòn Xanh – KCN Tân Bình",
+   "plate": "51D-152.67",
+   "at": "2026-11-27 00:46",
+   "gps": "10.81060, 106.61850",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T13_0",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Trung tâm phân phối Sài Gòn Xanh – Long Biên",
+   "plate": "51D-152.67",
+   "at": "2026-11-28 17:34",
+   "gps": "21.04200, 105.88900",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T13_1",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Trung tâm phân phối Sài Gòn Xanh – Long Biên",
+   "plate": "51D-152.67",
+   "at": "2026-11-28 17:37",
+   "gps": "21.04200, 105.88900",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T14_0",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Xưởng Gỗ Phương Nam – VSIP I",
+   "plate": "51C-468.25",
+   "at": "2026-11-30 10:13",
+   "gps": "10.92850, 106.71180",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T15_0",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – HTX Nông sản Langbiang – Xuân Thọ",
+   "plate": "29H-618.42",
+   "at": "2026-11-30 13:18",
+   "gps": "11.96000, 108.51000",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T15_1",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – HTX Nông sản Langbiang – Xuân Thọ",
+   "plate": "29H-618.42",
+   "at": "2026-11-30 13:19",
+   "gps": "11.96000, 108.51000",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T16_0",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Kho bánh kẹo – KCN Biên Hòa 2",
+   "plate": "51C-905.31",
+   "at": "2026-11-30 18:08",
+   "gps": "10.93300, 106.85500",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T21B_0",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Xưởng Gỗ Phương Nam – VSIP I",
+   "plate": "51C-468.25",
+   "at": "2026-11-20 00:45",
+   "gps": "10.92850, 106.71180",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T21B_1",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Xưởng Gỗ Phương Nam – VSIP I",
+   "plate": "51C-468.25",
+   "at": "2026-11-20 00:46",
+   "gps": "10.92850, 106.71180",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T21B_0",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Siêu thị Sài Gòn Xanh Ninh Kiều",
+   "plate": "51C-468.25",
+   "at": "2026-11-20 11:24",
+   "gps": "10.03410, 105.78520",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T21B_1",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Siêu thị Sài Gòn Xanh Ninh Kiều",
+   "plate": "51C-468.25",
+   "at": "2026-11-20 11:27",
+   "gps": "10.03410, 105.78520",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T26_0",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Kho tổng Dược Minh Tâm – KCN Quang Minh",
+   "plate": "65C-128.77",
+   "at": "2026-11-04 00:45",
+   "gps": "21.18800, 105.76400",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T26_0",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Kho dược Cần Thơ – KCN Trà Nóc",
+   "plate": "65C-128.77",
+   "at": "2026-11-05 20:54",
+   "gps": "10.10600, 105.72800",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T27_0",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Kho lạnh Sài Gòn Xanh – Lê Minh Xuân",
+   "plate": "51C-739.84",
+   "at": "2026-11-28 00:45",
+   "gps": "10.74420, 106.54760",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T27_1",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Kho lạnh Sài Gòn Xanh – Lê Minh Xuân",
+   "plate": "51C-739.84",
+   "at": "2026-11-28 00:46",
+   "gps": "10.74420, 106.54760",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T27_0",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Siêu thị Sài Gòn Xanh Ninh Kiều",
+   "plate": "51C-739.84",
+   "at": "2026-11-28 10:24",
+   "gps": "10.03410, 105.78520",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T27_1",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Siêu thị Sài Gòn Xanh Ninh Kiều",
+   "plate": "51C-739.84",
+   "at": "2026-11-28 10:27",
+   "gps": "10.03410, 105.78520",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T28_0",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Kho Sài Gòn Xanh – KCN Tân Bình",
+   "plate": "29C-357.19",
+   "at": "2026-11-25 00:45",
+   "gps": "10.81060, 106.61850",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T28_0",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Trung tâm phân phối Thủ Đức",
+   "plate": "29C-357.19",
+   "at": "2026-11-25 08:24",
+   "gps": "10.84940, 106.77160",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T29_0",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Kho Sài Gòn Xanh – KCN Tân Bình",
+   "plate": "65C-311.08",
+   "at": "2026-11-23 00:45",
+   "gps": "10.81060, 106.61850",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "handover_T29_1",
+  "folder": "handover-photos",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "loading",
+   "caption": "Biên bản giao nhận – Kho Sài Gòn Xanh – KCN Tân Bình",
+   "plate": "65C-311.08",
+   "at": "2026-11-23 00:46",
+   "gps": "10.81060, 106.61850",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T29_0",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Trung tâm phân phối Nha Trang – KCN Suối Dầu",
+   "plate": "65C-311.08",
+   "at": "2026-11-23 16:24",
+   "gps": "12.10500, 109.07300",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "proof_T29_1",
+  "folder": "delivery-proofs",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "delivery",
+   "caption": "Giao hàng tại Trung tâm phân phối Nha Trang – KCN Suối Dầu",
+   "plate": "65C-311.08",
+   "at": "2026-11-23 16:27",
+   "gps": "12.10500, 109.07300",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "supp_T01",
+  "folder": "goods-value-docs",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "HÓA ĐƠN GIÁ TRỊ GIA TĂNG",
+   "fields": [
+    [
+     "Bên bán",
+     "Công ty Cổ phần Thực phẩm Sài Gòn Xanh"
+    ],
+    [
+     "Hàng hóa",
+     "Rau củ quả tươi"
+    ],
+    [
+     "Giá trị",
+     "150.000.000 đồng"
+    ],
+    [
+     "Chuyến",
+     "07A0BFE6"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "supp_T05",
+  "folder": "goods-value-docs",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "PHIẾU THU",
+   "fields": [
+    [
+     "Bên bán",
+     "Công ty Cổ phần Thực phẩm Sài Gòn Xanh"
+    ],
+    [
+     "Hàng hóa",
+     "Thực phẩm khô đóng thùng"
+    ],
+    [
+     "Giá trị",
+     "780.000.000 đồng"
+    ],
+    [
+     "Chuyến",
+     "18705C56"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "supp_T10",
+  "folder": "goods-value-docs",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "PHIẾU XUẤT KHO KIÊM VẬN CHUYỂN NỘI BỘ",
+   "fields": [
+    [
+     "Bên bán",
+     "Công ty Cổ phần Thực phẩm Sài Gòn Xanh"
+    ],
+    [
+     "Hàng hóa",
+     "Thủy hải sản đông lạnh (-18°C)"
+    ],
+    [
+     "Giá trị",
+     "1.350.000.000 đồng"
+    ],
+    [
+     "Chuyến",
+     "665504AA"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "supp_T04",
+  "folder": "goods-value-docs",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "ỦY NHIỆM CHI",
+   "fields": [
+    [
+     "Bên bán",
+     "Công ty TNHH Nội thất Gỗ Phương Nam"
+    ],
+    [
+     "Hàng hóa",
+     "Nội thất gỗ đóng kiện xuất khẩu"
+    ],
+    [
+     "Giá trị",
+     "1.100.000.000 đồng"
+    ],
+    [
+     "Chuyến",
+     "41729F87"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "supp_T13",
+  "folder": "goods-value-docs",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "HỢP ĐỒNG MUA BÁN HÀNG HÓA",
+   "fields": [
+    [
+     "Bên bán",
+     "Công ty Cổ phần Thực phẩm Sài Gòn Xanh"
+    ],
+    [
+     "Hàng hóa",
+     "Thực phẩm khô đóng thùng"
+    ],
+    [
+     "Giá trị",
+     "720.000.000 đồng"
+    ],
+    [
+     "Chuyến",
+     "0F0DBB4E"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "supp_T07",
+  "folder": "goods-value-docs",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "BẢNG KÊ HÀNG HÓA",
+   "fields": [
+    [
+     "Bên bán",
+     "Công ty TNHH Nội thất Gỗ Phương Nam"
+    ],
+    [
+     "Hàng hóa",
+     "Container 40HC nội thất"
+    ],
+    [
+     "Giá trị",
+     "990.000.000 đồng"
+    ],
+    [
+     "Chuyến",
+     "D9588E49"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "claim_T01_0",
+  "folder": "claim-evidence",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "HÓA ĐƠN GIÁ TRỊ GIA TĂNG",
+   "fields": [
+    [
+     "Chuyến",
+     "07A0BFE6"
+    ],
+    [
+     "Bên liên quan",
+     "Công ty Cổ phần Thực phẩm Sài Gòn Xanh"
+    ],
+    [
+     "Giá trị yêu cầu",
+     "6.800.000 đồng"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "claim_T01_1",
+  "folder": "claim-evidence",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "damage",
+   "caption": "Hàng hư hỏng sau vận chuyển",
+   "plate": "51C-739.84",
+   "at": "2026-10-16 20:40",
+   "gps": "10.74420, 106.54760",
+   "damaged": true
+  }
+ },
+ {
+  "slot": "claim_T01_2",
+  "folder": "claim-evidence",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "packaging",
+   "caption": "Bao bì bị rách khi nhận hàng",
+   "plate": "51C-739.84",
+   "at": "2026-10-16 20:40",
+   "gps": "10.74420, 106.54760",
+   "damaged": true
+  }
+ },
+ {
+  "slot": "claim_T02_0",
+  "folder": "claim-evidence",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "HÓA ĐƠN GIÁ TRỊ GIA TĂNG",
+   "fields": [
+    [
+     "Chuyến",
+     "59D19799"
+    ],
+    [
+     "Bên liên quan",
+     "Công ty Cổ phần Dược phẩm Minh Tâm"
+    ],
+    [
+     "Giá trị yêu cầu",
+     "15.600.000 đồng"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "claim_T02_1",
+  "folder": "claim-evidence",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "BIÊN BẢN XÁC NHẬN THIẾU HÀNG",
+   "fields": [
+    [
+     "Chuyến",
+     "59D19799"
+    ],
+    [
+     "Bên liên quan",
+     "Công ty Cổ phần Dược phẩm Minh Tâm"
+    ],
+    [
+     "Giá trị yêu cầu",
+     "15.600.000 đồng"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "claim_T03_0",
+  "folder": "claim-evidence",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "HÓA ĐƠN GIÁ TRỊ GIA TĂNG",
+   "fields": [
+    [
+     "Chuyến",
+     "1D8E265E"
+    ],
+    [
+     "Bên liên quan",
+     "Công ty Cổ phần Thực phẩm Sài Gòn Xanh"
+    ],
+    [
+     "Giá trị yêu cầu",
+     "11.700.000 đồng"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "claim_T03_1",
+  "folder": "claim-evidence",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "damage",
+   "caption": "Hàng hư hỏng sau vận chuyển",
+   "plate": "65C-311.08",
+   "at": "2026-10-25 16:40",
+   "gps": "10.03410, 105.78520",
+   "damaged": true
+  }
+ },
+ {
+  "slot": "claim_T03_2",
+  "folder": "claim-evidence",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "packaging",
+   "caption": "Bao bì bị rách khi nhận hàng",
+   "plate": "65C-311.08",
+   "at": "2026-10-25 16:40",
+   "gps": "10.03410, 105.78520",
+   "damaged": true
+  }
+ },
+ {
+  "slot": "claim_T04_0",
+  "folder": "claim-evidence",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "HÓA ĐƠN GIÁ TRỊ GIA TĂNG",
+   "fields": [
+    [
+     "Chuyến",
+     "41729F87"
+    ],
+    [
+     "Bên liên quan",
+     "Công ty TNHH Nội thất Gỗ Phương Nam"
+    ],
+    [
+     "Giá trị yêu cầu",
+     "49.500.000 đồng"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "claim_T04_1",
+  "folder": "claim-evidence",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "damage",
+   "caption": "Hàng hư hỏng sau vận chuyển",
+   "plate": "15C-772.13",
+   "at": "2026-10-30 01:10",
+   "gps": "20.83890, 106.76500",
+   "damaged": true
+  }
+ },
+ {
+  "slot": "claim_T04_2",
+  "folder": "claim-evidence",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "packaging",
+   "caption": "Bao bì bị rách khi nhận hàng",
+   "plate": "15C-772.13",
+   "at": "2026-10-30 01:10",
+   "gps": "20.83890, 106.76500",
+   "damaged": true
+  }
+ },
+ {
+  "slot": "claim_T04_3",
+  "folder": "claim-evidence",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "damage",
+   "caption": "Hàng hư hỏng sau vận chuyển",
+   "plate": "15C-772.13",
+   "at": "2026-10-30 01:10",
+   "gps": "20.83890, 106.76500",
+   "damaged": true
+  }
+ },
+ {
+  "slot": "claim_T05_0",
+  "folder": "claim-evidence",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "PHIẾU THU",
+   "fields": [
+    [
+     "Chuyến",
+     "18705C56"
+    ],
+    [
+     "Bên liên quan",
+     "Công ty Cổ phần Thực phẩm Sài Gòn Xanh"
+    ],
+    [
+     "Giá trị yêu cầu",
+     "23.400.000 đồng"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "claim_T06_0",
+  "folder": "claim-evidence",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "HÓA ĐƠN GIÁ TRỊ GIA TĂNG",
+   "fields": [
+    [
+     "Chuyến",
+     "EC35C069"
+    ],
+    [
+     "Bên liên quan",
+     "Công ty Cổ phần Thực phẩm Sài Gòn Xanh"
+    ],
+    [
+     "Giá trị yêu cầu",
+     "14.000.000 đồng"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "claim_T06_1",
+  "folder": "claim-evidence",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "damage",
+   "caption": "Hàng hư hỏng sau vận chuyển",
+   "plate": "29H-618.42",
+   "at": "2026-11-05 22:10",
+   "gps": "12.10500, 109.07300",
+   "damaged": true
+  }
+ },
+ {
+  "slot": "claim_T06_2",
+  "folder": "claim-evidence",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "packaging",
+   "caption": "Bao bì bị rách khi nhận hàng",
+   "plate": "29H-618.42",
+   "at": "2026-11-05 22:10",
+   "gps": "12.10500, 109.07300",
+   "damaged": true
+  }
+ },
+ {
+  "slot": "claim_T07_0",
+  "folder": "claim-evidence",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "HÓA ĐƠN GIÁ TRỊ GIA TĂNG",
+   "fields": [
+    [
+     "Chuyến",
+     "D9588E49"
+    ],
+    [
+     "Bên liên quan",
+     "Công ty TNHH Nội thất Gỗ Phương Nam"
+    ],
+    [
+     "Giá trị yêu cầu",
+     "29.700.000 đồng"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "claim_T07_1",
+  "folder": "claim-evidence",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "BIÊN BẢN XÁC NHẬN THIẾU HÀNG",
+   "fields": [
+    [
+     "Chuyến",
+     "D9588E49"
+    ],
+    [
+     "Bên liên quan",
+     "Công ty TNHH Nội thất Gỗ Phương Nam"
+    ],
+    [
+     "Giá trị yêu cầu",
+     "29.700.000 đồng"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "claim_T10_0",
+  "folder": "claim-evidence",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "HÓA ĐƠN GIÁ TRỊ GIA TĂNG",
+   "fields": [
+    [
+     "Chuyến",
+     "665504AA"
+    ],
+    [
+     "Bên liên quan",
+     "Công ty Cổ phần Thực phẩm Sài Gòn Xanh"
+    ],
+    [
+     "Giá trị yêu cầu",
+     "81.000.000 đồng"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "claim_T10_1",
+  "folder": "claim-evidence",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "GIẤY TIẾP NHẬN TIN BÁO VỀ TỘI PHẠM",
+   "fields": [
+    [
+     "Chuyến",
+     "665504AA"
+    ],
+    [
+     "Bên liên quan",
+     "Công ty Cổ phần Thực phẩm Sài Gòn Xanh"
+    ],
+    [
+     "Giá trị yêu cầu",
+     "81.000.000 đồng"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "claim_T11_0",
+  "folder": "claim-evidence",
+  "ext": "pdf",
+  "spec": {
+   "type": "doc",
+   "title": "HÓA ĐƠN GIÁ TRỊ GIA TĂNG",
+   "fields": [
+    [
+     "Chuyến",
+     "C346E95D"
+    ],
+    [
+     "Bên liên quan",
+     "Công ty Cổ phần Dược phẩm Minh Tâm"
+    ],
+    [
+     "Giá trị yêu cầu",
+     "108.000.000 đồng"
+    ]
+   ]
+  }
+ },
+ {
+  "slot": "claim_T11_1",
+  "folder": "claim-evidence",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "damage",
+   "caption": "Hàng hư hỏng sau vận chuyển",
+   "plate": "15C-772.13",
+   "at": "2026-11-15 06:30",
+   "gps": "10.84940, 106.77160",
+   "damaged": true
+  }
+ },
+ {
+  "slot": "claim_T11_2",
+  "folder": "claim-evidence",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "packaging",
+   "caption": "Bao bì bị rách khi nhận hàng",
+   "plate": "15C-772.13",
+   "at": "2026-11-15 06:30",
+   "gps": "10.84940, 106.77160",
+   "damaged": true
+  }
+ },
+ {
+  "slot": "claim_T11_3",
+  "folder": "claim-evidence",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "damage",
+   "caption": "Hàng hư hỏng sau vận chuyển",
+   "plate": "15C-772.13",
+   "at": "2026-11-15 06:30",
+   "gps": "10.84940, 106.77160",
+   "damaged": true
+  }
+ },
+ {
+  "slot": "complaint_1",
+  "folder": "complaints",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "scale",
+   "caption": "Khối lượng thực tế cao hơn khai báo",
+   "plate": "65C-311.08",
+   "at": "2026-10-25 13:30",
+   "gps": "10.03410, 105.78520",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "complaint_2",
+  "folder": "complaints",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "damage",
+   "caption": "14 thùng nước giải khát bị móp",
+   "plate": "29H-618.42",
+   "at": "2026-11-05 19:00",
+   "gps": "12.10500, 109.07300",
+   "damaged": true
+  }
+ },
+ {
+  "slot": "complaint_3",
+  "folder": "complaints",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "truck",
+   "caption": "Tài xế tắt máy, không liên lạc được",
+   "plate": "60C-487.21",
+   "at": "2026-10-04 16:00",
+   "gps": "10.75780, 106.78890",
+   "damaged": false
+  }
+ },
+ {
+  "slot": "complaint_5",
+  "folder": "complaints",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "damage",
+   "caption": "Thùng gỗ thiết bị y tế bị nứt góc",
+   "plate": "15C-772.13",
+   "at": "2026-11-15 03:20",
+   "gps": "10.84940, 106.77160",
+   "damaged": true
+  }
+ },
+ {
+  "slot": "complaint_10",
+  "folder": "complaints",
+  "ext": "jpg",
+  "spec": {
+   "type": "photo",
+   "scene": "truck",
+   "caption": "Xe nhận hàng khác biển số đăng ký",
+   "plate": "51C-468.25",
+   "at": "2026-11-30 05:48",
+   "gps": "16.04720, 108.21100",
+   "damaged": false
+  }
+ }
+]

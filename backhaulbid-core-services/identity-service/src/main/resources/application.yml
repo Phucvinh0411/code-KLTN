@@ -107,6 +107,9 @@ app:
     otp-max-attempts: ${IDENTITY_EMAIL_OTP_MAX_ATTEMPTS:5}
 
 management:
+  health:
+    mail:
+      enabled: false
   endpoints:
     web:
       exposure:

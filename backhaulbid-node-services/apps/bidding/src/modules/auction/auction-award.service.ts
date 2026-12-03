@@ -61,7 +61,7 @@ export class AuctionAwardService implements OnModuleInit, OnModuleDestroy {
     private readonly notificationClient: AuctionNotificationClient,
     private readonly eventsService: BiddingEventsService,
     @Optional() private readonly redis?: RedisCacheService,
-  ) {}
+  ) { }
 
   onModuleInit() {
     this.pollTimer = setInterval(() => {
@@ -880,9 +880,9 @@ export class AuctionAwardService implements OnModuleInit, OnModuleDestroy {
   ): registration is AuctionRegistrationDocument {
     return Boolean(
       registration &&
-        registration.paymentStatus === RegistrationPaymentStatus.COMPLETED &&
-        (!depositRequired ||
-          registration.depositStatus === DepositStatus.LOCKED),
+      registration.paymentStatus === RegistrationPaymentStatus.COMPLETED &&
+      (!depositRequired ||
+        registration.depositStatus === DepositStatus.LOCKED),
     );
   }
 
@@ -907,10 +907,10 @@ export class AuctionAwardService implements OnModuleInit, OnModuleDestroy {
   ) {
     const deadline = attempt.signingDeadlineAt
       ? new Intl.DateTimeFormat('vi-VN', {
-          dateStyle: 'short',
-          timeStyle: 'short',
-          timeZone: 'Asia/Ho_Chi_Minh',
-        }).format(attempt.signingDeadlineAt)
+        dateStyle: 'short',
+        timeStyle: 'short',
+        timeZone: 'Asia/Ho_Chi_Minh',
+      }).format(attempt.signingDeadlineAt)
       : 'hạn quy định';
     return this.notificationClient.notify({
       userId: attempt.carrierId,

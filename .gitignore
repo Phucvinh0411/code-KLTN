@@ -2,9 +2,24 @@
 .git_child_backup/
 **/.git_child_backup/
 
-# Environment variables
+# Environment variables & secrets
 .env
 **/.env
+.env.local
+**/.env.local
+.env.k3s
+**/.env.k3s
 !.env.example
 !**/.env.example
+!.env.k3s.example
+!**/.env.k3s.example
 
+# SSH private keys & TLS secrets (NEVER commit)
+*.pem
+**/*.pem
+*.key
+**/*.key
+**/k3s/01-secret.yaml
+**/k3s/11-ingress-tls.yaml
+**/k3s/overlays/tls/ingress-tls.yaml
+**/k3s/overlays/tls/kustomization.yaml

@@ -68,7 +68,7 @@ export class AuctionService implements OnModuleInit, OnModuleDestroy {
     private readonly biddingSaga?: BiddingSagaService,
     @Optional()
     private readonly redis?: RedisCacheService,
-  ) {}
+  ) { }
 
   onModuleInit(): void {
     this.scheduleDueAuctionSynchronization();
@@ -827,8 +827,8 @@ export class AuctionService implements OnModuleInit, OnModuleDestroy {
     }
     const winningBid = auction.winningBidId
       ? await this.bidModel
-          .findOne({ _id: auction.winningBidId, auctionId: auction._id })
-          .exec()
+        .findOne({ _id: auction.winningBidId, auctionId: auction._id })
+        .exec()
       : null;
     await this.awardService.createForWinner(auction, winningBid);
   }
